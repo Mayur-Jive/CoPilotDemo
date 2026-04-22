@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DemoCoPilot.Application/DemoCoPilot.Application.csproj" />
+  <Project Path="DemoCoPilot.Domain/DemoCoPilot.Domain.csproj" />
+  <Project Path="DemoCoPilot.Infrastructure/DemoCoPilot.Infrastructure.csproj" />
+  <Project Path="DemoCoPilot.UnitTests/DemoCoPilot.UnitTests.csproj" />
+  <Project Path="DemoCoPilot/DemoCoPilot.csproj" />
+</Solution>
